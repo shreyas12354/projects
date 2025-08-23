@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ganesh Chaturthi • Prasad Sevan Invitation</title>
+  <meta name="description" content="You are warmly invited for Prasad Sevan (lunch) on the occasion of Ganesh Chaturthi."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --saffron:#ff9933;
+      --maroon:#7b1e1e;
+      --cream:#fff7ec;
+      --leaf:#1f6f50;
+      --ink:#2a2a2a;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background: radial-gradient(1200px 600px at 20% -10%, #ffe8c7, transparent 70%),
+                  radial-gradient(1200px 600px at 120% 10%, #ffe1e1, transparent 60%),
+                  linear-gradient(180deg, #fffaf2, #fff1db 60%, #fffaf2);
+      font-family:"Poppins", system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";
+      color:var(--ink);
+    }
+    .wrap{
+      max-width: 880px;
+      margin: 24px auto 48px;
+      padding: 16px;
+    }
+    .card{
+      background: var(--cream);
+      border: 1px solid #f3d7a6;
+      border-radius: 24px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.08);
+      overflow:hidden;
+    }
+    header.hero{
+      position:relative;
+      padding: 28px 24px 16px;
+      text-align:center;
+      background: linear-gradient(135deg, #fffaf2 0%, #ffe6cc 50%, #fff 100%);
+    }
+    .badge{
+      display:inline-block;
+      padding:8px 16px;
+      font-size:14px;
+      font-weight:600;
+      color:#7b1e1e;
+      background:#fff;
+      border:1px solid #f3d7a6;
+      border-radius:999px;
+      letter-spacing:.5px;
+    }
+    h1{
+      font-family:"Merriweather", serif;
+      font-weight:700;
+      font-size: clamp(28px, 4vw, 42px);
+      margin:14px 0 8px;
+      color:var(--maroon);
+      line-height:1.2;
+    }
+    .sub{
+      font-size: clamp(16px, 2.2vw, 18px);
+      color:#5b3a00;
+      margin:0 auto 10px;
+      max-width:680px;
+    }
+    .ganesha{
+      font-size: 56px;
+      line-height:1;
+      margin-top:8px;
+      filter: drop-shadow(0 6px 14px rgba(255,153,51,.35));
+    }
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      padding: 20px;
+    }
+    @media (min-width:860px){
+      .grid{ grid-template-columns: 1fr 1fr; padding: 24px; gap: 24px; }
+    }
+    .pane{
+      background:#fff;
+      border:1px solid #f3d7a6;
+      border-radius:20px;
+      padding:18px;
+    }
+    .pane h3{
+      margin:0 0 10px;
+      font-size:18px;
+      color:#7b1e1e;
+      letter-spacing:.3px;
+    }
+    .kv{ display:grid; grid-template-columns: 110px 1fr; gap:10px 14px; font-size:16px; }
+    .kv div.k{ color:#7b1e1e; font-weight:600;}
+    .map{
+      width:100%; height:320px; border:0; border-radius:14px; box-shadow: inset 0 0 0 1px #f3d7a6;
+    }
+    .btns{ display:flex; gap:12px; flex-wrap:wrap; margin-top:12px;}
+    .btn{
+      appearance:none; border:1px solid #d8b06f; background:#fff;
+      color:#7b1e1e; padding:10px 14px; border-radius:12px; font-weight:600;
+      text-decoration:none; cursor:pointer;
+    }
+    .btn.primary{ background:var(--saffron); color:#3a1300; border-color:#e78a2b; }
+    .btn.ghost{ background:#fff; }
+    .foot{
+      padding: 6px 18px 20px;
+      text-align:center;
+      color:#7b1e1e;
+      font-size:14px;
+    }
+    .audio-wrap{
+      display:flex; align-items:center; justify-content:center; gap:10px; margin-top:10px;
+    }
+    .aarti-btn{
+      border:none; padding:10px 16px; border-radius:999px; background:var(--leaf); color:#fff; font-weight:700; cursor:pointer;
+    }
+    .note{
+      margin-top:8px; font-size:13px; color:#555;
+    }
+    .divider{ height:12px; background: linear-gradient(90deg, transparent, #f4d8a7, transparent); margin: 0 16px; border-radius:12px;}
+    .rsvp-line{ font-size:15px; color:#333; }
+    .em{ font-weight:600; color:#7b1e1e; }
+    .tilak{ position:absolute; inset:auto 20px -16px auto; font-size:28px; }
+    .tilak span{ filter: drop-shadow(0 6px 14px rgba(0,0,0,.12));}
+    .floating-diyas{ position:absolute; left:16px; top:16px; font-size:20px; }
+    .floating-om{ position:absolute; right:16px; top:16px; font-size:20px; }
+    .small{ font-size:12px; color:#666; }
+    .lead{ font-size:16px; }
+    .center{ text-align:center; }
+    .animation-box {
+      text-align: center;
+      margin-top: 15px;
+    }
+    .ganesh-gif {
+      width: 120px; /* adjust size */
+      border-radius: 12px;
+    }    
+    #toggle-audio{
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+      background: rgb(221, 119, 85);
+      color: white;
+      border-radius: 5px;
+    }
+    #toggle-audio:hover{
+      background: red;
+    }
+  </style>
+</head>
+<body>
+  <!-- === HOW TO CUSTOMIZE ===
+    1) Replace DATE, TIME, FAMILY NAME, VENUE NAME, ADDRESS, and CITY below.
+    2) Update the Google Maps links: set the 'q=' parameter to your full address (URL-encoded; spaces can be +).
+    3) Add your devotional song mp3 URL in the audio <source> tag (see "YOUR_AUDIO_URL.mp3").
+       Tip: For Google Drive links, change
+       https://drive.google.com/file/d/FILE_ID/view?usp=sharing
+       to
+       https://drive.google.com/uc?export=download&id=FILE_ID
+    4) Save the file and share/host (GitHub Pages / Netlify Drop / Google Sites embed).
+  -->
+  <div class="wrap">
+    <div class="card">
+      <header class="hero">
+        <div class="floating-diyas">🪔🪔</div>
+        <div class="floating-om">ॐ</div>
+        <span class="badge">Ganesh Chaturthi • Prasad Sevan</span>
+        <h1>You're Invited to Seek Bappa's Blessings</h1>
+        <p class="sub">Please join <span class="em">The Mekaps</span> for <strong>Prasad Sevan (Lunch)</strong> at our home as we welcome <strong>Lord Ganesha</strong>.</p>
+         <div class="ganesha"><img src="https://png.pngtree.com/png-vector/20250121/ourmid/pngtree-ganesha-the-embodiment-of-prosperity-and-joy-png-image_15287837.png" alt="Lord Ganesha" style="width: 90px;; height: 90px;"></div>
+        <div class="tilak"><span>🧡</span></div>
+      </header>
+
+      <div class="divider"></div>
+
+      <section class="grid">
+        <div class="pane">
+          <h3>Event Details</h3>
+          <div class="kv">
+            <div class="k">Date</div><div>Wednesday, 27 August 2025</div>
+            <div class="k">Time</div><div>12:00 PM onwards</div>
+            <div class="k">Venue</div><div><strong>21-A 204 Ekdant CHS</strong></div>
+            <div class="k">Address</div><div>New Mahada Colony near IT park Goregaon East Mumbai 400063</div>
+            <div class="k">Dress Code</div><div>Traditional or casual—come as you are!</div>
+          </div>
+          <p class="note">🙏 Kindly be on time for Aarti followed by Prasad Sevan.</p>
+            <div class="animation-box">
+              <img src="https://media1.tenor.com/m/ZCVnCo2mBCEAAAAC/ganpati-bappa-morya-ganesh-idol.gif" alt="Ganesh Animation" class="ganesh-gif">
+              <audio id="bg-audio" autoplay muted loop>
+                  <source src="https://www.dropbox.com/scl/fi/ru8vf99fj1zlqbr0sa10z/Vakratunda-Mahakaya-Ganesh-Songs-By-Shankar-Mahadevan-320-Kbps-1-AudioTrimmer.com.mp3?rlkey=ag6tfiu58frnkwl36m6gmxyya&st=jjgcv95g&raw=1" type="audio/mpeg">
+                  Your browser does not support the audio element.
+              </audio>
+              <br>
+              <button id="toggle-audio">Unmute / Mute</button>
+            </div>              
+        </div>
+
+        <div class="pane">
+          <h3>Find Us</h3>
+          <!-- Replace the q= value below with your full address (URL-encode spaces as +) -->
+          <iframe class="map"src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d942.136972004271!2d72.8814968!3d19.1712578!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b717beadf4b5%3A0x306deee7c746ed!2sEkdant%2C%20EKDANT%20HOUSING%20SOCIETY%2C%2020%20-%2021%2C%20Dr%20Babasaheb%20Ambedkar%20Marg%2C%20New%20Mhada%20Colony%2C%20Goregaon%2C%20Mumbai%2C%20Maharashtra%20400065!5e0!3m2!1sen!2sin!4v1755948229937!5m2!1sen!2sin" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="btns">
+             <a class="btn primary" href="https://www.google.com/maps/place/Ekdant,+EKDANT+HOUSING+SOCIETY,+20+-+21,+Dr+Babasaheb+Ambedkar+Marg,+New+Mhada+Colony,+Goregaon,+Mumbai,+Maharashtra+400065/@19.1712578,72.8814968,19.08z" target="_blank">
+              📍 View on Google Maps
+            </a>
+            <a class="btn ghost" target="_blank" href="https://wa.me/?text=Join%20us%20for%20Prasad%20Sevan!%20Here%27s%20the%20location:https://maps.app.goo.gl/UExwZpes1N9JXSe46">Share on WhatsApp</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="grid">
+        <div class="pane">
+          <h3>Blessings & RSVP</h3>
+          <p class="lead">Your presence is the real gift. If convenient, please RSVP so we can plan Prasad.</p>
+          <p class="rsvp-line">Contact: <span class="em">Bijayeeni Mekap • +91-8879008066</span></p>
+          <div class="btns">
+            <a class="btn" href="tel:8879008066">Call</a>
+            <a class="btn" href="https://wa.me/918879008066?text=Hello%2C%20I%20want%20to%20RSVP%20for%20Ganesh%20Chaturthi!">Message </a>
+          </div>
+        </div>
+        <div class="pane center">
+          <h3>With Love,</h3>
+          <p class="lead"><strong>Mekaps</strong></p>
+          <p class="small">“Vakratunda Mahakaya Suryakoti Samaprabha, Nirvighnam Kuru Me Deva Sarva-Kaaryeshu Sarvada.”</p>
+        </div>
+      </section>
+
+      <footer class="foot">
+        Made with ❤️ for Bappa.
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    const audio = document.getElementById("bg-audio");
+    const toggleBtn = document.getElementById("toggle-audio");
+
+    // On first user click anywhere, unmute
+    document.body.addEventListener("click", function enableAudioOnce() {
+      audio.muted = false;  // unmute
+      audio.play();         // force play
+      document.body.removeEventListener("click", enableAudioOnce); // run only once
+    });
+
+    // Manual toggle with button
+    toggleBtn.addEventListener("click", () => {
+      audio.muted = !audio.muted;
+      toggleBtn.innerText = audio.muted ? "Unmute" : "Mute";
+    });
+  </script>
+</body>
+</html>
